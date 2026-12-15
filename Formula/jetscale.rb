@@ -5,21 +5,21 @@
 class Jetscale < Formula
   desc "JetScale CLI — cloud cost optimization from the terminal"
   homepage "https://jetscale.ai"
-  version "0.8.4"
+  version "0.9.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Jetscale-ai/cli/releases/download/v0.8.4/jetscale_0.8.4_darwin_amd64.tar.gz"
-      sha256 "ef32afa22bba0a1a163ca896f73e2b9ef8383eb1968b2bebb862aba43b015a5f"
+      url "https://github.com/Jetscale-ai/cli/releases/download/v0.9.0/jetscale_0.9.0_darwin_amd64.tar.gz"
+      sha256 "01b607d4e48f89dcdc3d6f76b536b3ad2a47ddac8052337b0c4600de5bfab60a"
 
       define_method(:install) do
         bin.install "jetscale"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Jetscale-ai/cli/releases/download/v0.8.4/jetscale_0.8.4_darwin_arm64.tar.gz"
-      sha256 "eb75eaba9e271196b1b3a9fce1835def17fb9d9087a7fde7f25c267090176e9b"
+      url "https://github.com/Jetscale-ai/cli/releases/download/v0.9.0/jetscale_0.9.0_darwin_arm64.tar.gz"
+      sha256 "654099093f9bd9a592a96485fe36603a4d022004c8b365eb6b9464577d072c21"
 
       define_method(:install) do
         bin.install "jetscale"
@@ -29,15 +29,15 @@ class Jetscale < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Jetscale-ai/cli/releases/download/v0.8.4/jetscale_0.8.4_linux_amd64.tar.gz"
-      sha256 "edf1a941ef15f0db52228f6f7eca112ec828f6432033bf8eaf45658ad98dfc72"
+      url "https://github.com/Jetscale-ai/cli/releases/download/v0.9.0/jetscale_0.9.0_linux_amd64.tar.gz"
+      sha256 "4f8959e921d78d16e38d50f8b8faa8ddda0ec5cb0b187cf84f50c421610aa1de"
       define_method(:install) do
         bin.install "jetscale"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Jetscale-ai/cli/releases/download/v0.8.4/jetscale_0.8.4_linux_arm64.tar.gz"
-      sha256 "6cb96e234966e9498248853eda3f6e905e320ad27963555c8ac5df15aee1e02b"
+      url "https://github.com/Jetscale-ai/cli/releases/download/v0.9.0/jetscale_0.9.0_linux_arm64.tar.gz"
+      sha256 "54791501aa314e8a7fce40d91cf149959ac5d2a2e7adb9a3bf7e1f150fd74325"
       define_method(:install) do
         bin.install "jetscale"
       end
